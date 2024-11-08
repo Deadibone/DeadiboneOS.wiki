@@ -13,11 +13,11 @@ DeadiboneOS is a lightweight, Python-based operating system designed for simplic
 
 ### Installation
 To install DeadiboneOS, follow these simple steps:
-1. **Download the latest release** from the [Releases page](https://github.com/Deadibone/DeadiboneOS/releases).
+1. **Download the latest release** from the [Releases page (Coming Soon)](https://github.com/Deadibone/DeadiboneOS/releases).
 2. **Extract the files** to a directory of your choice.
 3. **Run the application** by executing `python boneos.py` from the command line.
 
 ### Running DeadiboneOS
 Once installed, you can start DeadiboneOS by navigating to the installation directory and running the main script:
 ```bash
-python boneos.py
+python Deadiboneos.py
